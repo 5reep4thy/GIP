@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GIP</string>
+    <string name="service_label">GIP app blocking</string>
+    <string name="service_description">During a focus session, GIP checks which app is on screen and covers any app you did not select. It reads only the names of the apps and screens you open, stores no browsing or text content, and sends nothing off your phone.</string>
+</resources>
